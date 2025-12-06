@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>PIN-код</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="logo">C</div>
+
+      <h1 class="title" id="title">Введите новый PIN-код</h1>
+
+      <button class="back-link" id="backBtn">
+        ← Вернуться назад
+      </button>
+
+      <p class="subtitle" id="subtitle">
+        4 цифры для защиты доступа к сервису
+      </p>
+    </header>
+
+    <section class="info" id="infoBlock">
+      <p id="infoText">
+        Вы будете вводить этот PIN-код<br />при каждом входе
+      </p>
+    </section>
+
+    <section class="pin-section">
+      <div class="pin-dots">
+        <span class="dot" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+        <span class="dot" data-index="3"></span>
+      </div>
+    </section>
+
+    <section class="keyboard">
+      <div class="row">
+        <button class="key" data-digit="1">1</button>
+        <button class="key" data-digit="2">2</button>
+        <button class="key" data-digit="3">3</button>
+      </div>
+      <div class="row">
+        <button class="key" data-digit="4">4</button>
+        <button class="key" data-digit="5">5</button>
+        <button class="key" data-digit="6">6</button>
+      </div>
+      <div class="row">
+        <button class="key" data-digit="7">7</button>
+        <button class="key" data-digit="8">8</button>
+        <button class="key" data-digit="9">9</button>
+      </div>
+      <div class="row">
+        <div class="key placeholder"></div>
+        <button class="key" data-digit="0">0</button>
+        <button class="key backspace" data-action="backspace">⌫</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
